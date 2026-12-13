@@ -116,8 +116,8 @@ I love turning ideas into real products: secure auth, role-based dashboards, API
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zain-zk&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=79C0FF&icon_color=79C0FF&text_color=C9D1D9&ring_color=79C0FF" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zain-zk&layout=compact&langs_count=8&theme=transparent&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" alt="Top Languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zain-zk&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=79C0FF&icon_color=79C0FF&text_color=C9D1D9&ring_color=79C0FF" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zain-zk&layout=compact&langs_count=8&theme=transparent&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" alt="Top Languages"/>
 </div>
 
 <br/>
@@ -129,13 +129,36 @@ I love turning ideas into real products: secure auth, role-based dashboards, API
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zain-zk&bg_color=0D1117&color=79C0FF&line=79C0FF&point=3FB950&area=true&area_color=79C0FF&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Activity Graph"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=zain-zk&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies"/>
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+
+## 🟩 Contributions
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/3FB950/zain-zk" alt="zain-zk GitHub contribution chart" width="100%"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zain-zk&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zain-zk&bg_color=0D1117&color=3FB950&line=79C0FF&point=3FB950&area=true&area_color=238636&hide_border=true&custom_title=Contribution%20Activity&height=300&radius=16" width="100%" alt="Contribution activity graph"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=zain-zk&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=79C0FF&text_color=C9D1D9&ring_color=3FB950&hide=stars,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="Contribution highlights"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zain-zk&layout=donut&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Languages donut"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/zain-zk?tab=overview&from=2026-01-01&to=2026-12-31">
+    <img src="https://img.shields.io/badge/View_full_contribution_graph-0D1117?style=for-the-badge&logo=github&logoColor=3FB950&labelColor=161B22" alt="View contributions"/>
+  </a>
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
