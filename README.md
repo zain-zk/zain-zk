@@ -117,30 +117,23 @@ I love turning ideas into real products: secure auth, role-based dashboards, API
   <img src="https://streak-stats.demolab.com?user=zain-zk&theme=transparent&hide_border=true&background=0D1117&ring=79C0FF&fire=3FB950&currStreakLabel=79C0FF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Streak"/>
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zain-zk&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies"/>
-</div>
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
 
 ## 🟩 Contributions
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/3FB950/zain-zk" alt="zain-zk GitHub contribution chart" width="100%"/>
+  <img src="https://ghchart.rshah.org/3FB950/zain-zk" alt="GitHub contribution chart" width="100%"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zain-zk&bg_color=0D1117&color=3FB950&line=79C0FF&point=3FB950&area=true&area_color=238636&hide_border=true&custom_title=Contribution%20Activity&height=300&radius=16" width="100%" alt="Contribution activity graph"/>
+  <img src="https://github-contributor-stats.vercel.app/api?username=zain-zk&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Contributor stats"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=zain-zk&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=79C0FF&text_color=C9D1D9&ring_color=3FB950&hide=stars,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="Contribution highlights"/>
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zain-zk&layout=donut&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Languages donut"/>
 </div>
 
@@ -177,7 +170,7 @@ I love turning ideas into real products: secure auth, role-based dashboards, API
 <br/>
 
 <div align="center">
-  <img src="https://quote-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev quote"/>
 </div>
 
 <br/>
