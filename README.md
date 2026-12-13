@@ -85,17 +85,9 @@ I love turning ideas into real products: secure auth, role-based dashboards, API
 <br/>
 
 <div align="center">
-  <a href="https://github.com/zain-zk/Limo-App">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=zain-zk&repo=Limo-App&theme=transparent&bg_color=0D1117&title_color=79C0FF&icon_color=79C0FF&text_color=C9D1D9&border_color=30363D" alt="Limo App"/>
-  </a>
   <a href="https://github.com/zain-zk/weather-app">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=zain-zk&repo=weather-app&theme=transparent&bg_color=0D1117&title_color=79C0FF&icon_color=79C0FF&text_color=C9D1D9&border_color=30363D" alt="Weather App"/>
   </a>
-</div>
-
-<br/>
-
-<div align="center">
   <a href="https://github.com/zain-zk/To-Do-App">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=zain-zk&repo=To-Do-App&theme=transparent&bg_color=0D1117&title_color=79C0FF&icon_color=79C0FF&text_color=C9D1D9&border_color=30363D" alt="To-Do App"/>
   </a>
@@ -108,7 +100,6 @@ I love turning ideas into real products: secure auth, role-based dashboards, API
 | **[Fix It Now](https://github.com/zain-zk/market-place-react)** | Marketplace for repairs — auth, role dashboards, task tracking & chat | [Open ↗](https://market-place-react.vercel.app) |
 | **[Weather App](https://github.com/zain-zk/weather-app)** | Live forecasts with light / dark themes | [Open ↗](https://weather-app-ten-ashen-69.vercel.app) |
 | **[To-Do App](https://github.com/zain-zk/To-Do-App)** | Sleek React + Vite task manager | [Open ↗](https://to-do-app-hazel-theta.vercel.app) |
-| **[Limo App](https://github.com/zain-zk/Limo-App)** | TypeScript booking / management app | — |
 | **[Job Portal FYP](https://github.com/Zain-Baloch/Fyp-JobPortal)** | AI talent matching · Admin / Seeker / Employer | — |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
